@@ -1,0 +1,47 @@
+*** Settings ***
+
+Library           SeleniumLibrary                
+
+
+*** Variables ***
+
+# -------------------------------------------------------
+# 👤 Credenciais de acesso
+
+${USUARIO_PCW}          thiago.iuri.oliveira@cc9999.com
+${SENHA_PCW}            @7H!ag@0802!
+
+# -------------------------------------------------------
+# 🎯 LOCALIZADORES (locators)
+# -------------------------------------------------------
+
+# 🔹 PCW
+${INPUT_PCW_USUARIO}          id:user
+${INPUT_PCW_SENHA}            id:pass
+${INPUT_PCW_SUBMIT}           id:submit
+
+
+*** Keywords ***
+
+abrir navegador
+    Open Browser     https://novoportaloperacional-ti.vtal.com.br/  chrome
+   
+
+# -------------------------------------------------------
+# 💡 LOGIN PCW (em nova aba)
+# -------------------------------------------------------
+abrir e logar pcw
+    Maximize Browser Window
+    Sleep    3s    # tempo pra garantir que o portal carregue
+    Wait Until Element Is Visible    xpath=//div[contains(@class, 'q-item--clickable')]    60s
+    Click Element    xpath=(//div[contains(@class, 'q-item--clickable')])[1]
+    Sleep    2s
+
+
+*** Test Cases ***
+# -------------------------------------------------------
+# 🚀 CASO DE TESTE: ABRIR E LOGAR NOS SISTEMAS
+# -------------------------------------------------------
+CN 1: Efetuar fluxo no PCW
+    abrir navegador
+    abrir e logar pcw

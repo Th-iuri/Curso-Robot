@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-11-05T14:36:31.756161" rpa="false" schemaversion="5">
+<suite id="s1" name="Bdd" source="C:\Users\thiago.iuri.oliveira\OneDrive - Accenture\Desktop\Thiago Outomação\TutorialRobot\bdd.robot">
+<test id="s1-t1" name="Cenário 1: Executar vídeo no site do youtube" line="40">
+<kw name="Dado que eu acesso o site do youtube">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-05T14:36:32.287990" level="INFO">Opening browser 'chrome' to base url 'https://www.youtube.com/'.</msg>
+<msg time="2025-11-05T14:36:33.700041" level="WARN">The chromedriver version (140.0.7339.81) detected in PATH at C:\Users\thiago.iuri.oliveira\AppData\Local\Programs\Python\Python313\Scripts\chromedriver.exe might not be compatible with the detected chrome version (142.0.7444.60); currently, chromedriver 142.0.7444.59 is recommended for chrome 142.*, so it is advised to delete the driver in PATH and retry</msg>
+<msg time="2025-11-05T14:36:38.802334" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<msg time="2025-11-05T14:36:38.802671" level="FAIL">SessionNotCreatedException: Message: session not created: This version of ChromeDriver only supports Chrome version 140
+Current browser version is 142.0.7444.60 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff66561fd55+79861]
+	GetHandleVerifier [0x0x7ff66561fdb0+79952]
+	(No symbol) [0x0x7ff66539cada]
+	(No symbol) [0x0x7ff6653e1f94]
+	(No symbol) [0x0x7ff6653e0fac]
+	(No symbol) [0x0x7ff6653dab6a]
+	(No symbol) [0x0x7ff6653d6340]
+	(No symbol) [0x0x7ff66542a84f]
+	(No symbol) [0x0x7ff665429fd0]
+	(No symbol) [0x0x7ff66541c8b3]
+	(No symbol) [0x0x7ff6653e5272]
+	(No symbol) [0x0x7ff6653e6043]
+	GetHandleVerifier [0x0x7ff6658dba9d+2946365]
+	GetHandleVerifier [0x0x7ff6658d5d1a+2922426]
+	GetHandleVerifier [0x0x7ff6658f5aa7+3052871]
+	GetHandleVerifier [0x0x7ff66563ab3e+189918]
+	GetHandleVerifier [0x0x7ff665642adf+222591]
+	GetHandleVerifier [0x0x7ff665628b74+116244]
+	GetHandleVerifier [0x0x7ff665628d29+116681]
+	GetHandleVerifier [0x0x7ff66560f108+11176]
+	BaseThreadInitThunk [0x0x7ffa5059259d+29]
+	RtlUserThreadStart [0x0x7ffa5112af78+40]
+</msg>
+<arg>${URL}</arg>
+<arg>${Browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-11-05T14:36:32.287774" elapsed="6.523873">SessionNotCreatedException: Message: session not created: This version of ChromeDriver only supports Chrome version 140
+Current browser version is 142.0.7444.60 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff66561fd55+79861]
+	GetHandleVerifier [0x0x7ff66561fdb0+79952]
+	(No symbol) [0x0x7ff66539cada]
+	(No symbol) [0x0x7ff6653e1f94]
+	(No symbol) [0x0x7ff6653e0fac]
+	(No symbol) [0x0x7ff6653dab6a]
+	(No symbol) [0x0x7ff6653d6340]
+	(No symbol) [0x0x7ff66542a84f]
+	(No symbol) [0x0x7ff665429fd0]
+	(No symbol) [0x0x7ff66541c8b3]
+	(No symbol) [0x0x7ff6653e5272]
+	(No symbol) [0x0x7ff6653e6043]
+	GetHandleVerifier [0x0x7ff6658dba9d+2946365]
+	GetHandleVerifier [0x0x7ff6658d5d1a+2922426]
+	GetHandleVerifier [0x0x7ff6658f5aa7+3052871]
+	GetHandleVerifier [0x0x7ff66563ab3e+189918]
+	GetHandleVerifier [0x0x7ff665642adf+222591]
+	GetHandleVerifier [0x0x7ff665628b74+116244]
+	GetHandleVerifier [0x0x7ff665628d29+116681]
+	GetHandleVerifier [0x0x7ff66560f108+11176]
+	BaseThreadInitThunk [0x0x7ffa5059259d+29]
+	RtlUserThreadStart [0x0x7ffa5112af78+40]
+</status>
+</kw>
+<status status="FAIL" start="2025-11-05T14:36:32.287209" elapsed="6.524666">SessionNotCreatedException: Message: session not created: This version of ChromeDriver only supports Chrome version 140
+Current browser version is 142.0.7444.60 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff66561fd55+79861]
+	GetHandleVerifier [0x0x7ff66561fdb0+79952]
+	(No symbol) [0x0x7ff66539cada]
+	(No symbol) [0x0x7ff6653e1f94]
+	(No symbol) [0x0x7ff6653e0fac]
+	(No symbol) [0x0x7ff6653dab6a]
+	(No symbol) [0x0x7ff6653d6340]
+	(No symbol) [0x0x7ff66542a84f]
+	(No symbol) [0x0x7ff665429fd0]
+	(No symbol) [0x0x7ff66541c8b3]
+	(No symbol) [0x0x7ff6653e5272]
+	(No symbol) [0x0x7ff6653e6043]
+	GetHandleVerifier [0x0x7ff6658dba9d+2946365]
+	GetHandleVerifier [0x0x7ff6658d5d1a+2922426]
+	GetHandleVerifier [0x0x7ff6658f5aa7+3052871]
+	GetHandleVerifier [0x0x7ff66563ab3e+189918]
+	GetHandleVerifier [0x0x7ff665642adf+222591]
+	GetHandleVerifier [0x0x7ff665628b74+116244]
+	GetHandleVerifier [0x0x7ff665628d29+116681]
+	GetHandleVerifier [0x0x7ff66560f108+11176]
+	BaseThreadInitThunk [0x0x7ffa5059259d+29]
+	RtlUserThreadStart [0x0x7ffa5112af78+40]
+</status>
+</kw>
+<kw name="Quando digito o nome da música">
+<status status="NOT RUN" start="2025-11-05T14:36:38.812153" elapsed="0.000041"/>
+</kw>
+<kw name="E clico no botão buscar">
+<status status="NOT RUN" start="2025-11-05T14:36:38.812371" elapsed="0.000034"/>
+</kw>
+<kw name="E clico na primeira opção da lista">
+<status status="NOT RUN" start="2025-11-05T14:36:38.812551" elapsed="0.000024"/>
+</kw>
+<kw name="Então o vídeo é executado">
+<status status="NOT RUN" start="2025-11-05T14:36:38.812741" elapsed="0.000029"/>
+</kw>
+<status status="FAIL" start="2025-11-05T14:36:32.286595" elapsed="6.526478">SessionNotCreatedException: Message: session not created: This version of ChromeDriver only supports Chrome version 140
+Current browser version is 142.0.7444.60 with binary path C:\Program Files\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff66561fd55+79861]
+	GetHandleVerifier [0x0x7ff66561fdb0+79952]
+	(No symbol) [0x0x7ff66539cada]
+	(No symbol) [0x0x7ff6653e1f94]
+	(No symbol) [0x0x7ff6653e0fac]
+	(No symbol) [0x0x7ff6653dab6a]
+	(No symbol) [0x0x7ff6653d6340]
+	(No symbol) [0x0x7ff66542a84f]
+	(No symbol) [0x0x7ff665429fd0]
+	(No symbol) [0x0x7ff66541c8b3]
+	(No symbol) [0x0x7ff6653e5272]
+	(No symbol) [0x0x7ff6653e6043]
+	GetHandleVerifier [0x0x7ff6658dba9d+2946365]
+	GetHandleVerifier [0x0x7ff6658d5d1a+2922426]
+	GetHandleVerifier [0x0x7ff6658f5aa7+3052871]
+	GetHandleVerifier [0x0x7ff66563ab3e+189918]
+	GetHandleVerifier [0x0x7ff665642adf+222591]
+	GetHandleVerifier [0x0x7ff665628b74+116244]
+	GetHandleVerifier [0x0x7ff665628d29+116681]
+	GetHandleVerifier [0x0x7ff66560f108+11176]
+	BaseThreadInitThunk [0x0x7ffa5059259d+29]
+	RtlUserThreadStart [0x0x7ffa5112af78+40]
+</status>
+</test>
+<status status="FAIL" start="2025-11-05T14:36:31.758656" elapsed="7.056150"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Bdd" id="s1" pass="0" fail="1" skip="0">Bdd</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-05T14:36:33.700041" level="WARN">The chromedriver version (140.0.7339.81) detected in PATH at C:\Users\thiago.iuri.oliveira\AppData\Local\Programs\Python\Python313\Scripts\chromedriver.exe might not be compatible with the detected chrome version (142.0.7444.60); currently, chromedriver 142.0.7444.59 is recommended for chrome 142.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>

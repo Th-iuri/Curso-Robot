@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-10-07T17:40:22.137346" rpa="false" schemaversion="5">
+<suite id="s1" name="Estudos" source="C:\Users\thiago.iuri.oliveira\OneDrive - Accenture\Desktop\Thiago Outomação\Estudos.robot">
+<test id="s1-t1" name="Cenário 1: Acessando o site do Robot" line="12">
+<kw name="Abrir Site">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T17:40:22.812993" level="INFO">Opening browser 'chrome' to base url 'https://robotframework.org/'.</msg>
+<arg>https://robotframework.org/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T17:40:22.812808" elapsed="24.896718"/>
+</kw>
+<status status="PASS" start="2025-10-07T17:40:22.812167" elapsed="24.897662"/>
+</kw>
+<status status="PASS" start="2025-10-07T17:40:22.811332" elapsed="24.900789"/>
+</test>
+<status status="PASS" start="2025-10-07T17:40:22.139976" elapsed="25.573760"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Estudos" id="s1" pass="1" fail="0" skip="0">Estudos</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
